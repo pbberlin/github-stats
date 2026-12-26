@@ -3,7 +3,7 @@ Go
     "size": 4584176,
     "occurrences": 23,
     "color": "#00ADD8",
-    "prop": 37.73814290681868
+    "prop": 37.735732259124546
 }
 
 JavaScript
@@ -11,7 +11,7 @@ JavaScript
     "size": 3582716,
     "occurrences": 21,
     "color": "#f1e05a",
-    "prop": 29.493860707474106
+    "prop": 29.491976690354317
 }
 
 Python
@@ -19,7 +19,7 @@ Python
     "size": 2039765,
     "occurrences": 16,
     "color": "#3572A5",
-    "prop": 19.504668022465516
+    "prop": 19.503422097802257
 }
 
 CSS
@@ -27,7 +27,7 @@ CSS
     "size": 841202,
     "occurrences": 19,
     "color": "#663399",
-    "prop": 6.924996180229924
+    "prop": 6.924553823378529
 }
 
 Jupyter Notebook
@@ -35,7 +35,7 @@ Jupyter Notebook
     "size": 329531,
     "occurrences": 1,
     "color": "#DA5B0B",
-    "prop": 2.712785890032771
+    "prop": 2.712612601933602
 }
 skippped-2
 
@@ -44,7 +44,7 @@ R
     "size": 322736,
     "occurrences": 1,
     "color": "#198CE7",
-    "prop": 2.6568476623007133
+    "prop": 2.65667794743937
 }
 skippped-3
 
@@ -53,15 +53,15 @@ TypeScript
     "size": 167282,
     "occurrences": 4,
     "color": "#3178c6",
-    "prop": 1.4646677853763395
+    "prop": 1.4645742249160856
 }
 
 Shell
 {
-    "size": 95072,
+    "size": 95848,
     "occurrences": 16,
     "color": "#89e051",
-    "prop": 0.9660560742247184
+    "prop": 0.972382192315772
 }
 
 SQL
@@ -69,7 +69,7 @@ SQL
     "size": 71424,
     "occurrences": 2,
     "color": "#336790",
-    "prop": 0.5879811593133898
+    "prop": 0.5879436000877174
 }
 
 BibTeX Style
@@ -77,7 +77,7 @@ BibTeX Style
     "size": 46250,
     "occurrences": 1,
     "color": null,
-    "prop": 0.3807421681541817
+    "prop": 0.38071784699900496
 }
 skippped-5
 
@@ -86,7 +86,7 @@ Lua
     "size": 24603,
     "occurrences": 1,
     "color": "#000080",
-    "prop": 0.20253836893183425
+    "prop": 0.2025254311290058
 }
 
 Batchfile
@@ -94,7 +94,7 @@ Batchfile
     "size": 22278,
     "occurrences": 12,
     "color": "#C1F12E",
-    "prop": 0.18339835723543482
+    "prop": 0.18338664206365043
 }
 skippped-4
 
@@ -103,7 +103,7 @@ Svelte
     "size": 10636,
     "occurrences": 2,
     "color": "#ff3e00",
-    "prop": 0.08755835028081896
+    "prop": 0.08755275720392253
 }
 skippped-6
 
@@ -112,7 +112,7 @@ Dockerfile
     "size": 5912,
     "occurrences": 1,
     "color": "#384d54",
-    "prop": 0.04866913941897345
+    "prop": 0.048666030518013347
 }
 skippped- < 0.1 percent
 
@@ -121,7 +121,7 @@ PowerShell
     "size": 2335,
     "occurrences": 1,
     "color": "#012456",
-    "prop": 0.01922233432735166
+    "prop": 0.01922110643767949
 }
 skippped- < 0.1 percent
 
@@ -130,7 +130,7 @@ Stata
     "size": 944,
     "occurrences": 2,
     "color": "#1a5f91",
-    "prop": 0.00777125636189292
+    "prop": 0.007770759947395906
 }
 skippped- < 0.1 percent
 
@@ -139,7 +139,7 @@ Erlang
     "size": 310,
     "occurrences": 1,
     "color": "#B83998",
-    "prop": 0.0025520015595199208
+    "prop": 0.0025518385420473847
 }
 skippped- < 0.1 percent
 
@@ -148,7 +148,7 @@ Visual Basic
     "size": 156,
     "occurrences": 2,
     "color": "#945db7",
-    "prop": 0.0012842330428551858
+    "prop": 0.0012841510082561031
 }
 skippped- < 0.1 percent
 
